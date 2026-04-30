@@ -1,1 +1,9 @@
 # CyberAware-URL-Classifier
+
+Produk yang akan dikembangkan dalam proyek ini bernama CyberAware URL Classifier, yaitu sistem berbasis machine learning yang berfungsi untuk mengklasifikasikan URL sebagai legitimate atau phishing. Sistem ini dikembangkan menggunakan dataset Phishing URL - Websites Dataset (PhiUSIIL) yang berisi data URL legitimate dan phishing. Berdasarkan informasi dari UCI Machine Learning Repository, dataset PhiUSIIL terdiri dari 134.850 URL legitimate dan 100.945 URL phishing, dengan fitur yang diekstraksi dari struktur URL dan source code halaman web, seperti karakteristik URL, title, probabilitas karakter URL, dan fitur terkait legitimasi domain.
+
+Solusi yang ditawarkan adalah sistem klasifikasi otomatis untuk mendeteksi URL phishing menggunakan metode Extreme Gradient Boosting (XGBoost). Sistem ini bekerja dengan memanfaatkan fitur-fitur yang diekstraksi dari URL, seperti panjang URL, panjang domain, jumlah subdomain, penggunaan HTTPS, keberadaan obfuscation, serta jumlah karakter khusus dalam URL. Output sistem berupa klasifikasi apakah sebuah URL termasuk phishing atau legitimate, sehingga dapat membantu pengguna meningkatkan kewaspadaan sebelum mengakses tautan tertentu.
+
+CyberAware URL Classifier menyelesaikan masalah rendahnya cybersecurity awareness dengan cara memberikan alat bantu berbasis data untuk mengenali ancaman phishing secara lebih terukur. Dalam konteks perusahaan, sistem ini dapat digunakan sebagai media edukasi dan simulasi awareness, misalnya dengan menampilkan hasil klasifikasi URL, indikator risiko, serta penjelasan sederhana mengenai karakteristik URL yang mencurigakan. Dengan demikian, proyek ini tidak hanya membangun model deteksi phishing, tetapi juga mendukung peningkatan cybersecurity awareness pengguna melalui pemahaman terhadap pola URL berbahaya.
+
+Link Dataset : https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset
